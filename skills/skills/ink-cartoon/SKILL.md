@@ -1,0 +1,1 @@
+skills/ink-cartoon/SKILL.md
